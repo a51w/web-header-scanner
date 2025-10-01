@@ -1,0 +1,37 @@
+[
+  {
+    "url": "localhost:5000",
+    "status": "error",
+    "missing_headers": [],
+    "present_headers": {},
+    "error": "HTTPConnectionPool(host='localhost', port=5000): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002C036E17CB0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))"
+  },
+  {
+    "url": "127.0.0.1:8000",
+    "status": "error",
+    "missing_headers": [],
+    "present_headers": {},
+    "error": "HTTPConnectionPool(host='127.0.0.1', port=8000): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002C036EF4A50>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))"
+  },
+  {
+    "url": "http://example.com",
+    "status": 200,
+    "missing_headers": [
+      "Content-Security-Policy",
+      "X-Frame-Options",
+      "X-Content-Type-Options",
+      "Referrer-Policy",
+      "Strict-Transport-Security",
+      "X-XSS-Protection",
+      "Permissions-Policy"
+    ],
+    "present_headers": {}
+  },
+  {
+    "url": "https://httpbin.org",
+    "status": "error",
+    "missing_headers": [],
+    "present_headers": {},
+    "error": "HTTPSConnectionPool(host='httpbin.org', port=443): Read timed out. (read timeout=8)"
+  }
+]

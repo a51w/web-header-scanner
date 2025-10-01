@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Security Header Scan Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { color: #333; }
+        table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        .missing { color: red; font-weight: bold; }
+        .ok { color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Web Security Header Scan Report</h1>
+    <table>
+        <tr>
+            <th>URL</th>
+            <th>Status</th>
+            <th>Missing Headers</th>
+            <th>Present Headers</th>
+        </tr>
+
+        <tr>
+            <td>localhost:5000</td>
+            <td>error</td>
+            <td class="missing">None</td>
+            <td class="ok">None</td>
+        </tr>
+    
+        <tr>
+            <td>127.0.0.1:8000</td>
+            <td>error</td>
+            <td class="missing">None</td>
+            <td class="ok">None</td>
+        </tr>
+    
+        <tr>
+            <td>http://example.com</td>
+            <td>200</td>
+            <td class="missing">Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Strict-Transport-Security, X-XSS-Protection, Permissions-Policy</td>
+            <td class="ok">None</td>
+        </tr>
+    
+        <tr>
+            <td>https://httpbin.org</td>
+            <td>error</td>
+            <td class="missing">None</td>
+            <td class="ok">None</td>
+        </tr>
+    
+    </table>
+</body>
+</html>
